@@ -1,0 +1,7 @@
+Kamu BUILDER REBUILD make.fun e3 made2/3. Image Prompt slug u-jackxyz72-one-image-prompt-that-always-works-5bffd438. e1 doorway peeling paint, e2 thumb-smudge night train. e3 sebelumnya direktori imgprompt-e3-s56uyh + repo image-prompt-after-rain-droplets-s56uyh TERKARANTINA flag transkrip — JANGAN baca/sentuh, konsep BARU beda. JANGAN submit build saja jangan tanya.
+Quota live node ~/workspace/makefun/makefun-api.mjs GET /api/competitions/<slug>/quota made>=3 berhenti. Rules brief + leaderboard, requirements repo_url+commit_sha, batas 2 baris/140 kar (cek persis).
+6+ draf sudut beda, rank-drafts.py --bounty 'One image prompt that always works' pilih terkuat terbeda reusabilitas lintas subjek.
+Kit FRESH https://make.fun/c/<slug>/kit direktori BARU ~/workspace/makefun/imgprompt-e3r-<rand6> kit luar repo, hindari ls entry.
+File write/edit saja tulis jalanin EDIT jalanin prompt.txt verbatim. README badge live slug-prefixed repo usulan unik baru jangan create, tanpa shields.
+Commit, guard PASS, kit check. Flag karantina rebuild nol. Jangan pkill/cetak key.
+Laporkan judul teks direktori commit repo usulan check ranking karantina.
